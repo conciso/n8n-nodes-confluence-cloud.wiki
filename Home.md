@@ -1,29 +1,37 @@
-# Confluence Cloud Node für n8n
+# Confluence Cloud Node for n8n
 
-Willkommen zur Dokumentation der Confluence Cloud Custom Node für n8n! Diese Node ermöglicht es Ihnen, Confluence Cloud Inhalte direkt in Ihren n8n-Workflows zu erstellen, zu bearbeiten und zu verwalten.
+Welcome to the documentation for the Confluence Cloud Custom Node for n8n! This node enables you to create, edit, and manage Confluence Cloud content directly within your n8n workflows.
 
-## 🚀 Schnellstart
+## 🚀 Quick Start
 
-1. **Installation**: Folgen Sie der [Installation im Repository](https://github.com/[ihr-username]/n8n-nodes-confluence-cloud#installation)
-2. **Credentials einrichten**: → [Credentials Setup](./Credentials-Setup)
-3. **Node verwenden**: → [Node Documentation](./Node-Documentation)
-4. **Beispiele anschauen**: → [Workflow Examples](./Workflow-Examples)
+1. **Installation**: Follow the [installation guide in the repository](https://github.com/conciso/n8n-nodes-confluence-cloud#installation)
+2. **Setup Credentials**: → [Credentials Setup](./Credentials-Setup)
+3. **Use the Node**: → [Node Documentation](./Node-Documentation)
+4. **View Examples**: → [Workflow Examples](./Workflow-Examples)
 
-## ✨ Was kann diese Node?
+## ✨ What can this node do?
 
-- 📁 **Spaces verwalten** - Erstellen, bearbeiten, löschen
-- 📄 **Pages erstellen** - Automatisierte Content-Erstellung
-- 💬 **Comments verwalten** - Interaktion und Feedback
-- 🏷️ **Labels organisieren** - Content-Kategorisierung
-- 🔍 **Content suchen** - Erweiterte Suchfunktionen
+- 📁 **Manage Spaces** - Create, edit, delete spaces
+- 📄 **Create Pages** - Automated content creation
+- 💬 **Handle Comments** - Interaction and feedback management
+- 🏷️ **Organize Labels** - Content categorization
+- 🔍 **Search Content** - Advanced search functionality
 
-## 🔗 Nützliche Links
+## 🔗 Useful Links
 
-- [GitHub Repository](https://github.com/[ihr-username]/n8n-nodes-confluence-cloud)
-- [Confluence Cloud API Dokumentation](https://developer.atlassian.com/cloud/confluence/rest/v2/)
+- [GitHub Repository](https://github.com/[your-username]/n8n-nodes-confluence-cloud)
+- [Confluence Cloud API Documentation](https://developer.atlassian.com/cloud/confluence/rest/v2/)
 - [n8n Community](https://community.n8n.io/)
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/[ihr-username]/n8n-nodes-confluence-cloud/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/[ihr-username]/n8n-nodes-confluence-cloud/discussions)
+- **Issues**: [GitHub Issues](https://github.com/conciso/n8n-nodes-confluence-cloud/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/conciso/n8n-nodes-confluence-cloud/discussions)
+
+## 🌟 Features
+
+- ✅ Full Confluence Cloud REST API v2 support
+- ✅ Automatic fallback to v1 API when needed
+- ✅ Built-in rate limiting and error handling
+- ✅ Comprehensive operation coverage
+- ✅ Easy credential management
