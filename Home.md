@@ -14,7 +14,7 @@ Welcome to the documentation for the Confluence Cloud Custom Node for n8n! This 
 - 📁 **Manage Spaces** - Create, edit, delete spaces
 - 📄 **Create Pages** - Automated content creation
 - 💬 **Handle Comments** - Interaction and feedback management
-- 🏷️ **Organize Labels** - Content categorization
+- 🏷️ **Organize Templates** - Content templates
 - 🔍 **Search Content** - Advanced search functionality
 
 ## 📦 Installation
