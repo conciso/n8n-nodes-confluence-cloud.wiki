@@ -7,7 +7,7 @@ Step-by-step guide to set up authentication for the Confluence Cloud Node.
 - Confluence Cloud account
 - Admin permissions or ability to create API tokens
 
-## 🔑 Create API Token (Recommended)
+## 🔑 Create API Token
 
 ### Step 1: Generate API Token
 1. Go to [Atlassian Account Settings](https://id.atlassian.com/manage-profile/security/api-tokens)
@@ -62,9 +62,6 @@ Step-by-step guide to set up authentication for the Confluence Cloud Node.
 - Standard: 300 requests/minute
 - On exceeded: Automatic retry with backoff
 - Optimization: Use batch operations when possible
-
-### Legacy Basic Auth
-Available for older setups, but API tokens are strongly recommended for security.
 
 ## 🌐 Multiple Instances
 
