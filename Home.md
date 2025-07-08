@@ -32,7 +32,7 @@ Install the node using n8n's Community Nodes feature:
 
 ## 🔗 Useful Links
 
-- [GitHub Repository](https://github.com/[your-username]/n8n-nodes-confluence-cloud)
+- [GitHub Repository](https://github.com/conciso/n8n-nodes-confluence-cloud)
 - [Confluence Cloud API Documentation](https://developer.atlassian.com/cloud/confluence/rest/v2/)
 - [n8n Community](https://community.n8n.io/)
 
