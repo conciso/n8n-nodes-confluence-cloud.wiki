@@ -3,55 +3,59 @@ Complete reference for all available operations in the Confluence Cloud Node.
 ## 📋 Supported Operations
 
 ### 📁 Space Operations
-| Operation | Description | API Version |
-|-----------|-------------|-------------|
-| **Get Spaces** | Retrieve all spaces or search for specific ones | V2 |
-| **Get Space** | Get details of a specific space | V2 |
-| **Create Space** | Create a new space | V2 |
-| **Update Space** | Modify space properties | V2 |
-| **Delete Space** | Remove a space | V2 |
+| Operation | Method | Path | API Version |
+|-----------|--------|------|-------------|
+| **Get Spaces** | GET | `/spaces` | V2 |
+| **Get Space** | GET | `/spaces/{id}` | V2 |
+| **Create Space** | POST | `/space` | V1 (Legacy) |
+| **Update Space** | PUT | `/space/{spaceKey}` | V1 (Legacy) |
+| **Delete Space** | DELETE | `/space/{spaceKey}` | V1 (Legacy) |
 
 ### 📄 Page Operations
-| Operation | Description | API Version |
-|-----------|-------------|-------------|
-| **Get Pages** | List pages with filtering options | V2 |
-| **Get Page** | Retrieve a specific page | V2 |
-| **Create Page** | Create new page content | V2 |
-| **Update Page** | Modify existing pages | V2 |
-| **Delete Page** | Remove pages | V2 |
+| Operation | Method | Path | API Version |
+|-----------|--------|------|-------------|
+| **Get Pages** | GET | `/pages` | V2 |
+| **Create Page** | POST | `/pages` | V2 |
+| **Get Page** | GET | `/pages/{id}` | V2 |
+| **Update Page** | PUT | `/pages/{id}` | V2 |
+| **Delete Page** | DELETE | `/pages/{id}` | V2 |
+| **Get Space Pages** | GET | `/spaces/{id}/pages` | V2 |
 
-### 💬 Comment Operations
-| Operation | Description | API Version |
-|-----------|-------------|-------------|
-| **Get Comments** | Retrieve comments for content | V2 |
-| **Add Comment** | Create new comments | V2 |
-| **Update Comment** | Modify existing comments | V2 |
-| **Delete Comment** | Remove comments | V2 |
-
-### 🏷️ Label Operations
-| Operation | Description | API Version |
-|-----------|-------------|-------------|
-| **Get Labels** | Retrieve labels for content | V2 |
-| **Add Labels** | Attach labels to content | V2 |
-| **Remove Labels** | Remove labels from content | V2 |
+### 🏗️ Template Operations
+| Operation | Method | Path | API Version |
+|-----------|--------|------|-------------|
+| **Get Page Templates** | GET | `/template/page` | V1 (Legacy) |
+| **Get Blueprint Templates** | GET | `/template/blueprint` | V1 (Legacy) |
+| **Create Template** | POST | `/template` | V1 (Legacy) |
+| **Update Template** | PUT | `/template` | V1 (Legacy) |
+| **Get Template** | GET | `/template/{contentTemplateId}` | V1 (Legacy) |
+| **Delete Template** | DELETE | `/template/{contentTemplateId}` | V1 (Legacy) |
 
 ### 🔍 Search Operations
-| Operation | Description | API Version |
-|-----------|-------------|-------------|
-| **Search Content** | Search across all content types | V2 |
-| **Get Content** | Retrieve content by ID | V2 |
+| Operation | Method | Path | API Version |
+|-----------|--------|------|-------------|
+| **Search Content** | GET | `/content/search` | V1 (Legacy) |
 
-### 👥 User Operations
-| Operation | Description | API Version |
-|-----------|-------------|-------------|
-| **Get Users** | List users in the instance | V2 |
-| **Get User** | Get specific user details | V2 |
-
-### 📊 Analytics Operations
-| Operation | Description | API Version |
-|-----------|-------------|-------------|
-| **Get Analytics** | Retrieve content analytics | V2 |
-| **Get Views** | Get page view statistics | V2 |
+### 💬 Comment Operations
+| Operation | Method | Path | API Version |
+|-----------|--------|------|-------------|
+| **Get Page Footer Comments** | GET | `/pages/{id}/footer-comments` | V2 |
+| **Get Page Inline Comments** | GET | `/pages/{id}/inline-comments` | V2 |
+| **Get Blog Footer Comments** | GET | `/blogposts/{id}/footer-comments` | V2 |
+| **Get Blog Inline Comments** | GET | `/blogposts/{id}/inline-comments` | V2 |
+| **Get Custom Content Comments** | GET | `/custom-content/{id}/footer-comments` | V2 |
+| **Get Footer Comments** | GET | `/footer-comments` | V2 |
+| **Create Footer Comment** | POST | `/footer-comments` | V2 |
+| **Get Footer Comment** | GET | `/footer-comments/{comment-id}` | V2 |
+| **Update Footer Comment** | PUT | `/footer-comments/{comment-id}` | V2 |
+| **Delete Footer Comment** | DELETE | `/footer-comments/{comment-id}` | V2 |
+| **Get Footer Comment Children** | GET | `/footer-comments/{id}/children` | V2 |
+| **Get Inline Comments** | GET | `/inline-comments` | V2 |
+| **Create Inline Comment** | POST | `/inline-comments` | V2 |
+| **Get Inline Comment** | GET | `/inline-comments/{comment-id}` | V2 |
+| **Update Inline Comment** | PUT | `/inline-comments/{comment-id}` | V2 |
+| **Delete Inline Comment** | DELETE | `/inline-comments/{comment-id}` | V2 |
+| **Get Inline Comment Children** | GET | `/inline
 
 ## 🔧 API Compatibility
 
