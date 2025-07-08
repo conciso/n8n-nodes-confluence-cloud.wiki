@@ -1,81 +1,112 @@
-# Node Documentation
+Complete reference for all available operations in the Confluence Cloud Node.
 
-Vollständige Referenz aller verfügbaren Operationen der Confluence Cloud Node.
-
-## 📋 Unterstützte Operationen
+## 📋 Supported Operations
 
 ### 📁 Space Operations
-| Operation | Beschreibung | API Version |
-|-----------|--------------|-------------|
-| **Get Spaces** | Alle Spaces abrufen oder suchen | V2 |
-| **Get Space** | Details eines spezifischen Space | V2 |
-| **Create Space** | Neuen Space erstellen | V2 |
-| **Update Space** | Space-Eigenschaften ändern | V2 |
-| **Delete Space** | Space löschen | V2 |
+| Operation | Description | API Version |
+|-----------|-------------|-------------|
+| **Get Spaces** | Retrieve all spaces or search for specific ones | V2 |
+| **Get Space** | Get details of a specific space | V2 |
+| **Create Space** | Create a new space | V2 |
+| **Update Space** | Modify space properties | V2 |
+| **Delete Space** | Remove a space | V2 |
 
 ### 📄 Page Operations
-| Operation | Beschreibung | API Version |
-|-----------|--------------|-------------|
-| **Get Pages** | Pages mit Filteroptionen auflisten | V2 |
-| **Get Page** | Spezifische Page abrufen | V2 |
-| **Create Page** | Neue Page erstellen | V2 |
-| **Update Page** | Bestehende Page bearbeiten | V2 |
-| **Delete Page** | Page löschen | V2 |
+| Operation | Description | API Version |
+|-----------|-------------|-------------|
+| **Get Pages** | List pages with filtering options | V2 |
+| **Get Page** | Retrieve a specific page | V2 |
+| **Create Page** | Create new page content | V2 |
+| **Update Page** | Modify existing pages | V2 |
+| **Delete Page** | Remove pages | V2 |
 
 ### 💬 Comment Operations
-| Operation | Beschreibung | API Version |
-|-----------|--------------|-------------|
-| **Get Comments** | Kommentare für Content abrufen | V2 |
-| **Add Comment** | Neuen Kommentar erstellen | V2 |
-| **Update Comment** | Bestehenden Kommentar bearbeiten | V2 |
-| **Delete Comment** | Kommentar löschen | V2 |
+| Operation | Description | API Version |
+|-----------|-------------|-------------|
+| **Get Comments** | Retrieve comments for content | V2 |
+| **Add Comment** | Create new comments | V2 |
+| **Update Comment** | Modify existing comments | V2 |
+| **Delete Comment** | Remove comments | V2 |
 
 ### 🏷️ Label Operations
-| Operation | Beschreibung | API Version |
-|-----------|--------------|-------------|
-| **Get Labels** | Labels für Content abrufen | V2 |
-| **Add Labels** | Labels zu Content hinzufügen | V2 |
-| **Remove Labels** | Labels von Content entfernen | V2 |
+| Operation | Description | API Version |
+|-----------|-------------|-------------|
+| **Get Labels** | Retrieve labels for content | V2 |
+| **Add Labels** | Attach labels to content | V2 |
+| **Remove Labels** | Remove labels from content | V2 |
 
-*[Hier würden Sie Ihre vollständige Operations-Tabelle aus der README einfügen]*
+### 🔍 Search Operations
+| Operation | Description | API Version |
+|-----------|-------------|-------------|
+| **Search Content** | Search across all content types | V2 |
+| **Get Content** | Retrieve content by ID | V2 |
 
-## 🔧 API-Kompatibilität
+### 👥 User Operations
+| Operation | Description | API Version |
+|-----------|-------------|-------------|
+| **Get Users** | List users in the instance | V2 |
+| **Get User** | Get specific user details | V2 |
 
-Diese Node unterstützt beide Confluence API-Versionen:
+### 📊 Analytics Operations
+| Operation | Description | API Version |
+|-----------|-------------|-------------|
+| **Get Analytics** | Retrieve content analytics | V2 |
+| **Get Views** | Get page view statistics | V2 |
 
-- **V2 API** (bevorzugt) - Moderne, optimierte Endpoints
-- **V1 API** (Legacy) - Fallback für ältere Funktionen
+## 🔧 API Compatibility
 
-Die Node wählt automatisch die beste verfügbare API-Version für jede Operation.
+This node supports both Confluence API versions:
 
-## 💡 Verwendungshinweise
+- **V2 API** (preferred) - Modern, optimized endpoints
+- **V1 API** (legacy) - Fallback for older functionality
 
-### Batch-Operationen
-Für große Datenmengen nutzen Sie Pagination-Parameter:
-- `limit`: Anzahl Ergebnisse pro Request
-- `cursor`: Für Navigation durch große Resultsets
+The node automatically selects the best available API version for each operation.
+
+## 💡 Usage Guidelines
+
+### Pagination
+For large datasets, use pagination parameters:
+- `limit`: Number of results per request (max 250)
+- `cursor`: For navigating through large result sets
+- `returnAll`: Automatically fetch all results
+
+### Content Formats
+- **Storage Format**: For programmatic content creation
+- **Atlas Document Format**: For modern Confluence editors
+- **Wiki Markup**: Legacy format (limited support)
 
 ### Error Handling
-Die Node behandelt automatisch:
-- Rate Limiting mit exponential Backoff
-- Temporäre Verbindungsfehler
-- API-Version-Fallbacks
+The node automatically handles:
+- Rate limiting with exponential backoff
+- Temporary connection errors
+- API version fallbacks
+- Authentication renewal
 
-### Content-Formate
-- **Storage Format**: Für programmatische Content-Erstellung
-- **Atlas Document Format**: Für moderne Confluence-Editoren
-- **Wiki Markup**: Legacy-Format (begrenzte Unterstützung)
+### Performance Tips
+- Use specific filters to reduce data transfer
+- Implement batch operations for bulk changes
+- Cache frequently accessed data
+- Monitor API rate limits in workflow logs
 
-## 🚫 Nicht unterstützte Operationen?
+## 🚫 Unsupported Operations?
 
-Falls Sie Confluence API-Endpoints benötigen, die von dieser Node nicht abgedeckt werden:
+If you need Confluence API endpoints not covered by this node:
 
-1. Verwenden Sie die [HTTP Request Node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)
-2. Nutzen Sie Ihre Confluence Cloud API Credentials
-3. Referenz: [Confluence Cloud REST API Docs](https://developer.atlassian.com/cloud/confluence/rest/v2/)
+1. Use the [HTTP Request Node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)
+2. Use your Confluence Cloud API credentials
+3. Reference: [Confluence Cloud REST API Docs](https://developer.atlassian.com/cloud/confluence/rest/v2/)
 
-## 📚 Weiterführende Ressourcen
+## 📚 Additional Resources
 
-- [Workflow Examples](./Workflow-Examples) - Praktische Anwendungsbeispiele
-- [Credentials Setup](./Credentials-Setup) - Authentifizierung einrichten
-- [Confluence API Dokumentation](https://developer.atlassian.com/cloud/confluence/rest/v2/)
+- [Workflow Examples](./Workflow-Examples) - Practical usage examples
+- [Credentials Setup](./Credentials-Setup) - Authentication setup
+- [Confluence API Documentation](https://developer.atlassian.com/cloud/confluence/rest/v2/)
+- [Confluence Storage Format](https://confluence.atlassian.com/doc/confluence-storage-format-790796544.html)
+
+## 🔄 Migration from Other Nodes
+
+### From Basic HTTP Request
+Replace manual API calls with structured node operations for better maintainability and error handling.
+
+### From Legacy Confluence Nodes
+This node provides more comprehensive coverage and better performance than older implementations.
