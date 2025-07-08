@@ -4,7 +4,7 @@ Welcome to the documentation for the Confluence Cloud Custom Node for n8n! This 
 
 ## 🚀 Quick Start
 
-1. **Installation**: Follow the [installation guide in the repository](https://github.com/conciso/n8n-nodes-confluence-cloud#installation)
+1. **Installation**: Follow the [installation guide in the repository](#📦 Installation)
 2. **Setup Credentials**: → [Credentials Setup](./Credentials-Setup)
 3. **Use the Node**: → [Node Documentation](./Node-Documentation)
 4. **View Examples**: → [Workflow Examples](./Workflow-Examples)
@@ -16,6 +16,19 @@ Welcome to the documentation for the Confluence Cloud Custom Node for n8n! This 
 - 💬 **Handle Comments** - Interaction and feedback management
 - 🏷️ **Organize Labels** - Content categorization
 - 🔍 **Search Content** - Advanced search functionality
+
+## 📦 Installation
+
+Install the node using n8n's Community Nodes feature:
+
+1. **Via n8n Interface:**
+   - Go to **Settings** → **Community Nodes**
+   - Install package: `@conciso/n8n-nodes-confluence-cloud`
+
+2. **Via npm (for self-hosted n8n):**
+   ```bash
+   npm install @conciso/n8n-nodes-confluence-cloud
+   ```
 
 ## 🔗 Useful Links
 
