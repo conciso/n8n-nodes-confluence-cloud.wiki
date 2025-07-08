@@ -430,6 +430,6 @@ Regular backup of critical content with version control and restore capabilities
 
 ---
 
-**💬 Have your own workflow ideas?** Share them in the [GitHub Discussions](https://github.com/[your-username]/n8n-nodes-confluence-cloud/discussions)!
+**💬 Have your own workflow ideas?** Share them in the [GitHub Discussions](https://github.com/conciso/n8n-nodes-confluence-cloud/discussions)!
 
-**🐛 Found an issue?** Report it in [GitHub Issues](https://github.com/[your-username]/n8n-nodes-confluence-cloud/issues)!
+**🐛 Found an issue?** Report it in [GitHub Issues](https://github.com/conciso/n8n-nodes-confluence-cloud/issues)!
