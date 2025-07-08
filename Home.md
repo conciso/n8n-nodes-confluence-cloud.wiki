@@ -4,7 +4,7 @@ Welcome to the documentation for the Confluence Cloud Custom Node for n8n! This 
 
 ## 🚀 Quick Start
 
-1. **Installation**: Follow the [installation guide in the repository](#📦%20Installation)
+1. **Installation**: Follow the installation guide (see below)
 2. **Setup Credentials**: → [Credentials Setup](./Credentials-Setup)
 3. **Use the Node**: → [Node Documentation](./Node-Documentation)
 4. **View Examples**: → [Workflow Examples](./Workflow-Examples)
