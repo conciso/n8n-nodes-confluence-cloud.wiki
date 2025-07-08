@@ -1,67 +1,74 @@
 # Confluence Cloud API Credentials
 
-Schritt-für-Schritt Anleitung zur Einrichtung der Authentifizierung für die Confluence Cloud Node.
+Step-by-step guide to set up authentication for the Confluence Cloud Node.
 
-## 📋 Voraussetzungen
+## 📋 Prerequisites
 
-- Confluence Cloud Account
-- Admin-Berechtigung oder API-Token-Erstellung möglich
+- Confluence Cloud account
+- Admin permissions or ability to create API tokens
 
-## 🔑 API Token erstellen (Empfohlen)
+## 🔑 Create API Token (Recommended)
 
-### Schritt 1: API Token generieren
-1. Gehen Sie zu [Atlassian Account Settings](https://id.atlassian.com/manage-profile/security/api-tokens)
-2. Klicken Sie auf **"Create API token"**
-3. Vergeben Sie einen Namen: `n8n-confluence-integration`
-4. Kopieren Sie den generierten Token (⚠️ nur einmal sichtbar!)
+### Step 1: Generate API Token
+1. Go to [Atlassian Account Settings](https://id.atlassian.com/manage-profile/security/api-tokens)
+2. Click **"Create API token"**
+3. Give it a label: `n8n-confluence-integration`
+4. Copy the generated token (⚠️ only visible once!)
 
-### Schritt 2: In n8n konfigurieren
+### Step 2: Configure in n8n
 1. In n8n: **Credentials** → **Add credential** → **Confluence Cloud API**
-2. Füllen Sie aus:
-   - **Domain**: `https://ihr-unternehmen.atlassian.net`
-   - **Email**: Ihre Atlassian Account E-Mail
-   - **API Token**: Den kopierten Token einfügen
+2. Fill in:
+   - **Domain**: `https://your-company.atlassian.net`
+   - **Email**: Your Atlassian account email
+   - **API Token**: Paste the copied token
 
-### Schritt 3: Testen
-- Klicken Sie auf **"Test"** um die Verbindung zu prüfen
-- ✅ Bei Erfolg: Credentials sind bereit zur Nutzung
+### Step 3: Test Connection
+- Click **"Test"** to verify the connection
+- ✅ On success: Credentials are ready to use
 
 ## 🔧 Troubleshooting
 
-### ❌ "Unauthorized" Fehler
-- **Ursache**: Falsche Credentials
-- **Lösung**: 
-  - E-Mail-Adresse prüfen (muss mit Atlassian Account übereinstimmen)
-  - API Token neu generieren
-  - Domain-Format prüfen (mit `https://`)
+### ❌ "Unauthorized" Error
+- **Cause**: Invalid credentials
+- **Solution**: 
+  - Verify email address matches your Atlassian account
+  - Regenerate API token
+  - Check domain format includes `https://`
 
-### ❌ "Forbidden" Fehler
-- **Ursache**: Fehlende Berechtigungen
-- **Lösung**:
-  - Confluence-Zugriff prüfen
-  - Space-Berechtigungen vom Admin erfragen
-  - Account-Status prüfen
+### ❌ "Forbidden" Error
+- **Cause**: Missing permissions
+- **Solution**:
+  - Verify Confluence access permissions
+  - Request space permissions from admin
+  - Check account status
 
-### ❌ "Not Found" Fehler
-- **Ursache**: Falsche Domain oder API-Version
-- **Lösung**:
-  - Domain-URL doppelt prüfen
-  - Confluence Cloud (nicht Server) verwenden
-  - Netzwerk-Connectivity prüfen
+### ❌ "Not Found" Error
+- **Cause**: Wrong domain or API version
+- **Solution**:
+  - Double-check domain URL
+  - Ensure using Confluence Cloud (not Server)
+  - Check network connectivity
 
-## 🔒 Sicherheits-Tipps
+## 🔒 Security Best Practices
 
-- ✅ API Tokens statt Passwörter verwenden
-- ✅ Tokens regelmäßig rotieren (alle 90 Tage)
-- ✅ Separate Service-Accounts für Automatisierung
-- ✅ Minimale erforderliche Berechtigungen vergeben
+- ✅ Use API tokens instead of passwords
+- ✅ Rotate tokens regularly (every 90 days recommended)
+- ✅ Use dedicated service accounts for automation
+- ✅ Grant minimal required permissions only
 
-## 💡 Erweiterte Konfiguration
+## 💡 Advanced Configuration
 
-### API-Rate-Limits
-- Standard: 300 Requests/Minute
-- Bei Überschreitung: Automatisches Retry mit Backoff
-- Optimierung: Batch-Operationen verwenden
+### API Rate Limits
+- Standard: 300 requests/minute
+- On exceeded: Automatic retry with backoff
+- Optimization: Use batch operations when possible
 
 ### Legacy Basic Auth
-Für ältere Setups möglich, aber API Tokens sind stark empfohlen.
+Available for older setups, but API tokens are strongly recommended for security.
+
+## 🌐 Multiple Instances
+
+You can configure multiple Confluence instances:
+1. Create separate credentials for each domain
+2. Use descriptive names: `Confluence-Production`, `Confluence-Staging`
+3. Select appropriate credentials in each workflow node
